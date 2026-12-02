@@ -1,0 +1,21 @@
+list,ranking,rank,name,club_name,league_id,age,position_group,league_minutes,prev_value_eur,market_value_in_eur,predicted_value,gap_eur,score,set
+Overpriced €10-60m,A: euro gap,1,Iliman Ndiaye,Everton FC,GB1,26.2,Winger,2789,22000000.0,55000000.0,25825000.0,-29175000.0,-3.9339561974730177,train-oof
+Overpriced €10-60m,A: euro gap,2,Reece James,Chelsea FC,GB1,26.5,Full-Back,1960,30000000.0,60000000.0,33579000.0,-26421000.0,-3.410936433004872,train-oof
+Overpriced €10-60m,A: euro gap,3,Luka Vuskovic,Hamburger SV,L1,19.3,Centre-Back,2442,12000000.0,60000000.0,38309000.0,-21691000.0,-2.800296058752836,train-oof
+Overpriced €10-60m,A: euro gap,4,Felix Nmecha,Borussia Dortmund,L1,25.6,Central Midfield,2190,28000000.0,50000000.0,28593000.0,-21407000.0,-3.0274069729720843,train-oof
+Overpriced €10-60m,A: euro gap,5,Nick Woltemade,Newcastle United,GB1,24.3,Forward,2004,30000000.0,55000000.0,35875000.0,-19125000.0,-2.5788144739219008,train-oof
+Overpriced €10-60m,A: euro gap,6,Mamadou Sangaré,RC Lens,FR1,23.9,Central Midfield,2327,6000000.0,40000000.0,21164000.0,-18836000.0,-2.9782331003465794,train-oof
+Overpriced €10-60m,A: euro gap,7,Gerard Martín,FC Barcelona,ES1,24.3,Centre-Back,2122,12000000.0,35000000.0,18708000.0,-16292000.0,-2.7538506236073985,train-oof
+Overpriced €10-60m,A: euro gap,8,Dani Olmo,FC Barcelona,ES1,28.1,Attacking Midfield,2077,60000000.0,60000000.0,43883000.0,-16117000.0,-2.080695753027498,train-oof
+Overpriced €10-60m,A: euro gap,9,Jørgen Strand Larsen,Wolverhampton Wanderers,GB1,26.3,Forward,2315,30000000.0,40000000.0,24177000.0,-15823000.0,-2.501835970842213,train-oof
+Overpriced €10-60m,A: euro gap,10,Marc Cucurella,Chelsea FC,GB1,27.9,Full-Back,2710,35000000.0,50000000.0,34270000.0,-15730000.0,-2.2245579336128785,train-oof
+Overpriced €10-60m,B: euro gap / sqrt(value),1,Iliman Ndiaye,Everton FC,GB1,26.2,Winger,2789,22000000.0,55000000.0,25825000.0,-29175000.0,-3.9339561974730177,train-oof
+Overpriced €10-60m,B: euro gap / sqrt(value),2,Reece James,Chelsea FC,GB1,26.5,Full-Back,1960,30000000.0,60000000.0,33579000.0,-26421000.0,-3.410936433004872,train-oof
+Overpriced €10-60m,B: euro gap / sqrt(value),3,Felix Nmecha,Borussia Dortmund,L1,25.6,Central Midfield,2190,28000000.0,50000000.0,28593000.0,-21407000.0,-3.0274069729720843,train-oof
+Overpriced €10-60m,B: euro gap / sqrt(value),4,Mamadou Sangaré,RC Lens,FR1,23.9,Central Midfield,2327,6000000.0,40000000.0,21164000.0,-18836000.0,-2.9782331003465794,train-oof
+Overpriced €10-60m,B: euro gap / sqrt(value),5,Luka Vuskovic,Hamburger SV,L1,19.3,Centre-Back,2442,12000000.0,60000000.0,38309000.0,-21691000.0,-2.800296058752836,train-oof
+Overpriced €10-60m,B: euro gap / sqrt(value),6,Gerard Martín,FC Barcelona,ES1,24.3,Centre-Back,2122,12000000.0,35000000.0,18708000.0,-16292000.0,-2.7538506236073985,train-oof
+Overpriced €10-60m,B: euro gap / sqrt(value),7,Gabriel Gudmundsson,Leeds United,GB1,27.1,Full-Back,2639,7000000.0,20000000.0,8012000.0,-11988000.0,-2.6805982914267474,train-oof
+Overpriced €10-60m,B: euro gap / sqrt(value),8,Santiago Mouriño,Villarreal CF,ES1,24.3,Full-Back,2384,3000000.0,20000000.0,8073000.0,-11927000.0,-2.666958276763999,train-oof
+Overpriced €10-60m,B: euro gap / sqrt(value),9,Máximo Perrone,Como 1907,IT1,23.4,Central Midfield,2750,12000000.0,35000000.0,19348000.0,-15652000.0,-2.645670879002148,train-oof
+Overpriced €10-60m,B: euro gap / sqrt(value),10,Ramon Hendriks,VfB Stuttgart,L1,24.9,Centre-Back,2023,5000000.0,25000000.0,11897000.0,-13103000.0,-2.6206,test

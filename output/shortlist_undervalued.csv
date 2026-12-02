@@ -1,0 +1,41 @@
+list,ranking,rank,name,club_name,league_id,age,position_group,league_minutes,prev_value_eur,market_value_in_eur,predicted_value,gap_eur,score,set
+Undervalued €10-25m,A: euro gap,1,Andrea Cambiaso,Juventus FC,IT1,26.3,Full-Back,2796,35000000.0,20000000.0,35210000.0,15210000.0,3.4010593937771803,train-oof
+Undervalued €10-25m,A: euro gap,2,Juma Bah,OGC Nice,FR1,20.1,Centre-Back,1954,6000000.0,10000000.0,23065000.0,13065000.0,4.131515763009987,train-oof
+Undervalued €10-25m,A: euro gap,3,Valentín Gómez,Real Betis Balompié,ES1,22.9,Centre-Back,1875,10000000.0,12000000.0,21884000.0,9884000.0,2.853265030335131,train-oof
+Undervalued €10-25m,A: euro gap,4,Kojo Peprah Oppong,OGC Nice,FR1,22.0,Centre-Back,2429,1000000.0,10000000.0,19642000.0,9642000.0,3.049068119934351,test
+Undervalued €10-25m,A: euro gap,5,Arthur Theate,Eintracht Frankfurt,L1,26.0,Centre-Back,2144,24000000.0,17000000.0,25834000.0,8834000.0,2.1425597115709656,train-oof
+Undervalued €10-25m,A: euro gap,6,Melvin Bard,OGC Nice,FR1,25.6,Full-Back,2396,15000000.0,10000000.0,18506000.0,8506000.0,2.689833377739223,train-oof
+Undervalued €10-25m,A: euro gap,7,Pau Víctor,SC Braga,PO1,24.5,Forward,2269,4000000.0,15000000.0,23355000.0,8355000.0,2.1572517238375313,train-oof
+Undervalued €10-25m,A: euro gap,8,Cucho Hernández,Real Betis Balompié,ES1,27.1,Forward,2595,18000000.0,18000000.0,26218000.0,8218000.0,1.9370011759303494,train-oof
+Undervalued €10-25m,A: euro gap,9,Ritsu Doan,Eintracht Frankfurt,L1,27.9,Winger,2379,25000000.0,17000000.0,24787000.0,7787000.0,1.8886249121579248,train-oof
+Undervalued €10-25m,A: euro gap,10,Dani Vivian,Athletic Bilbao,ES1,26.9,Centre-Back,2563,40000000.0,20000000.0,27654000.0,7654000.0,1.711486429978339,train-oof
+Undervalued €10-25m,B: euro gap / sqrt(value),1,Juma Bah,OGC Nice,FR1,20.1,Centre-Back,1954,6000000.0,10000000.0,23065000.0,13065000.0,4.131515763009987,train-oof
+Undervalued €10-25m,B: euro gap / sqrt(value),2,Andrea Cambiaso,Juventus FC,IT1,26.3,Full-Back,2796,35000000.0,20000000.0,35210000.0,15210000.0,3.4010593937771803,train-oof
+Undervalued €10-25m,B: euro gap / sqrt(value),3,Kojo Peprah Oppong,OGC Nice,FR1,22.0,Centre-Back,2429,1000000.0,10000000.0,19642000.0,9642000.0,3.049068119934351,test
+Undervalued €10-25m,B: euro gap / sqrt(value),4,Valentín Gómez,Real Betis Balompié,ES1,22.9,Centre-Back,1875,10000000.0,12000000.0,21884000.0,9884000.0,2.853265030335131,train-oof
+Undervalued €10-25m,B: euro gap / sqrt(value),5,Melvin Bard,OGC Nice,FR1,25.6,Full-Back,2396,15000000.0,10000000.0,18506000.0,8506000.0,2.689833377739223,train-oof
+Undervalued €10-25m,B: euro gap / sqrt(value),6,Anel Ahmedhodzic,Feyenoord Rotterdam,NL1,27.2,Centre-Back,2210,18000000.0,10000000.0,17547000.0,7547000.0,2.3865709501290757,test
+Undervalued €10-25m,B: euro gap / sqrt(value),7,Pau Víctor,SC Braga,PO1,24.5,Forward,2269,4000000.0,15000000.0,23355000.0,8355000.0,2.1572517238375313,train-oof
+Undervalued €10-25m,B: euro gap / sqrt(value),8,Arthur Theate,Eintracht Frankfurt,L1,26.0,Centre-Back,2144,24000000.0,17000000.0,25834000.0,8834000.0,2.1425597115709656,train-oof
+Undervalued €10-25m,B: euro gap / sqrt(value),9,Samuel Dahl,SL Benfica,PO1,23.2,Full-Back,2863,7000000.0,13000000.0,20435000.0,7435000.0,2.062097979467289,train-oof
+Undervalued €10-25m,B: euro gap / sqrt(value),10,Ernest Muci,Trabzonspor,TR1,25.2,Attacking Midfield,1860,10000000.0,11000000.0,17714000.0,6714000.0,2.024347167495105,train-oof
+Undervalued €25-60m,A: euro gap,1,Xavi Simons,Tottenham Hotspur,GB1,23.1,Attacking Midfield,1847,70000000.0,40000000.0,66830000.0,26830000.0,4.24219548111588,train-oof
+Undervalued €25-60m,A: euro gap,2,Micky van de Ven,Tottenham Hotspur,GB1,25.1,Centre-Back,3043,50000000.0,50000000.0,74744000.0,24744000.0,3.499330038735986,train-oof
+Undervalued €25-60m,A: euro gap,3,Mika Godts,Ajax Amsterdam,NL1,21.0,Winger,2686,10000000.0,35000000.0,58644000.0,23644000.0,3.996565439760209,train-oof
+Undervalued €25-60m,A: euro gap,4,Vitor Reis,Girona FC,ES1,20.4,Centre-Back,3138,30000000.0,30000000.0,51761000.0,21761000.0,3.9729968579566397,train-oof
+Undervalued €25-60m,A: euro gap,5,El Hadji Malick Diouf,West Ham United,GB1,21.4,Full-Back,2711,18000000.0,28000000.0,49291000.0,21291000.0,4.023620797419729,train-oof
+Undervalued €25-60m,A: euro gap,6,Kenneth Taylor,Società Sportiva Lazio S.p.A.,IT1,24.0,Central Midfield,2682,28000000.0,25000000.0,45690000.0,20690000.0,4.138,train-oof
+Undervalued €25-60m,A: euro gap,7,Milos Kerkez,Liverpool FC,GB1,22.6,Full-Back,2261,45000000.0,35000000.0,55035000.0,20035000.0,3.386533098697166,train-oof
+Undervalued €25-60m,A: euro gap,8,Hugo Larsson,Eintracht Frankfurt,L1,21.9,Central Midfield,1820,40000000.0,28000000.0,46326000.0,18326000.0,3.463288466183549,train-oof
+Undervalued €25-60m,A: euro gap,9,Ibrahima Konaté,Liverpool FC,GB1,27.0,Centre-Back,3100,60000000.0,45000000.0,62129000.0,17129000.0,2.55344055910626,train-oof
+Undervalued €25-60m,A: euro gap,10,Christos Tzolis,Club Brugge KV,BE1,24.3,Winger,3072,25000000.0,40000000.0,56775000.0,16775000.0,2.652360387466228,train-oof
+Undervalued €25-60m,B: euro gap / sqrt(value),1,Xavi Simons,Tottenham Hotspur,GB1,23.1,Attacking Midfield,1847,70000000.0,40000000.0,66830000.0,26830000.0,4.24219548111588,train-oof
+Undervalued €25-60m,B: euro gap / sqrt(value),2,Kenneth Taylor,Società Sportiva Lazio S.p.A.,IT1,24.0,Central Midfield,2682,28000000.0,25000000.0,45690000.0,20690000.0,4.138,train-oof
+Undervalued €25-60m,B: euro gap / sqrt(value),3,El Hadji Malick Diouf,West Ham United,GB1,21.4,Full-Back,2711,18000000.0,28000000.0,49291000.0,21291000.0,4.023620797419729,train-oof
+Undervalued €25-60m,B: euro gap / sqrt(value),4,Mika Godts,Ajax Amsterdam,NL1,21.0,Winger,2686,10000000.0,35000000.0,58644000.0,23644000.0,3.996565439760209,train-oof
+Undervalued €25-60m,B: euro gap / sqrt(value),5,Vitor Reis,Girona FC,ES1,20.4,Centre-Back,3138,30000000.0,30000000.0,51761000.0,21761000.0,3.9729968579566397,train-oof
+Undervalued €25-60m,B: euro gap / sqrt(value),6,Micky van de Ven,Tottenham Hotspur,GB1,25.1,Centre-Back,3043,50000000.0,50000000.0,74744000.0,24744000.0,3.499330038735986,train-oof
+Undervalued €25-60m,B: euro gap / sqrt(value),7,Hugo Larsson,Eintracht Frankfurt,L1,21.9,Central Midfield,1820,40000000.0,28000000.0,46326000.0,18326000.0,3.463288466183549,train-oof
+Undervalued €25-60m,B: euro gap / sqrt(value),8,Milos Kerkez,Liverpool FC,GB1,22.6,Full-Back,2261,45000000.0,35000000.0,55035000.0,20035000.0,3.386533098697166,train-oof
+Undervalued €25-60m,B: euro gap / sqrt(value),9,Nicolò Tresoldi,Club Brugge KV,BE1,21.8,Forward,2500,9000000.0,25000000.0,41158000.0,16158000.0,3.2316000000000003,train-oof
+Undervalued €25-60m,B: euro gap / sqrt(value),10,Vangelis Pavlidis,SL Benfica,PO1,27.5,Forward,2669,35000000.0,28000000.0,44477000.0,16477000.0,3.1138603108865186,train-oof

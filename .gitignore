@@ -1,0 +1,8 @@
+raw_data/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+catboost_info/
+.DS_Store
